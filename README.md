@@ -1,160 +1,181 @@
-# 👋 Hi, I'm Vivek!
-
+<!-- Header Banner -->
 <div align="center">
+  <img alt="Profile Banner" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Vivek%20Aravapalli&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+</div>
 
-**Data Scientist | AI/ML Enthusiast | Full-Stack Developer**
-
-Passionate about transforming data into actionable insights and building intelligent solutions.
-
-[📧 Email](mailto:vivekaravapalli@gmail.com) • [🔗 LinkedIn](https://www.linkedin.com/in/vivek-aravapalli-462a11316) • [💼 Portfolio](https://carrer-ai-pilot.vercel.app)
-
+<!-- Hero Introduction -->
+<div align="center">
+  <h3>📊 Data Science | 🤖 AI/ML | 💻 Full-Stack Developer</h3>
+  <p><em>Building intelligent systems that transform data into actionable insights</em></p>
+  
+  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vivekaravapalli@gmail.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivek-aravapalli-462a11316)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=web&logoColor=white)](https://carrer-ai-pilot.vercel.app)
 </div>
 
 ---
 
 ## 🎯 About Me
 
-I'm a data-driven developer focused on **Data Analytics**, **Machine Learning**, and **Python** development. I have a passion for:
-- 📊 Transforming raw data into compelling insights with advanced analytics
-- 🤖 Building intelligent ML/AI solutions for real-world problems
-- 🎨 Creating user-centric applications with clean, maintainable code
-- 🚀 Deploying production-ready systems end-to-end
+Data-driven developer passionate about **data analytics**, **machine learning**, and **building scalable systems**. I transform complex data into compelling insights and create intelligent solutions that solve real-world problems.
 
-Currently exploring opportunities in **Data Analytics** and **AI/ML** roles where I can make an impact.
+**Current Status:** Open to Data Analytics & AI/ML opportunities | Building at [CareerPilot AI](https://carrer-ai-pilot.vercel.app)
 
 ---
 
-## 🔧 Technical Stack
+## 📚 What I'm Currently Learning
 
-### **Languages & Core Skills**
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+- Advanced time-series forecasting (ARIMA, Prophet)
+- Deep learning with TensorFlow/PyTorch
+- Production ML deployment & monitoring
+- Advanced SQL optimization & analytics engineering
 
-### **Data Analytics & Visualization**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-Data%20Viz-blue?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37726?style=flat-square&logo=jupyter&logoColor=white)
+## 🚀 What I'm Building
+
+- **Data Analytics Pipelines** → Turning raw data into business intelligence
+- **ML Models** → Classification, detection, and prediction systems
+- **Full-Stack Applications** → React + FastAPI + PostgreSQL architectures
+- **AI-Powered Platforms** → ChatGPT integrations and intelligent automation
+
+---
+
+## 🔧 Technical Expertise
+
+### **Languages & Fundamentals**
+<div>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-CC2927?style=flat&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+</div>
+
+### **Data Science & Analytics**
+<div>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Jupyter-F37726?style=flat&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white" alt="Matplotlib" />
+</div>
 
 ### **AI & Machine Learning**
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-NLP-blue?style=flat-square)
-![Naive Bayes](https://img.shields.io/badge/ML-Classification-green?style=flat-square)
+<div>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Naive%20Bayes-4CAF50?style=flat" alt="Naive Bayes" />
+  <img src="https://img.shields.io/badge/NLP-NLTK-2196F3?style=flat" alt="NLTK" />
+  <img src="https://img.shields.io/badge/ML%20Pipeline-Classification-FF9800?style=flat" alt="ML Pipeline" />
+</div>
 
-### **Web & Backend Development**
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+### **Backend & Web Development**
+<div>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+</div>
 
-### **Tools & Platforms**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-## 📌 Featured Projects
-
-### 🏆 **Business Sales Analytics Dashboard**
-*End-to-end data analytics project with Power BI dashboard and business insights*
-
-- **Repository:** [furture-interns-data-analytics](https://github.com/vivek-1710/furture-interns-data-analytics)
-- **Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Power BI, Jupyter
-- **Key Achievements:**
-  - Analyzed 9,994 retail order records (2015-2018)
-  - Generated 18 professional data visualizations
-  - Created interactive Power BI dashboard with KPIs
-  - Uncovered profit drivers: Technology (17.4% margin) vs Furniture (2.5% margin)
-  - $2.30M revenue analysis with 12.47% profit margin insights
-- **Deliverables:** Cleaned dataset, EDA charts, Power BI dashboard, business recommendations
-
----
-
-### 🤖 **Phishing Email Detection System**
-*Machine Learning web application for email security analysis*
-
-- **Repository:** [Phishing-Email-Detector](https://github.com/vivek-1710/Phishing-Email-Detector)
-- **Technologies:** Python, Flask, Scikit-Learn, TF-IDF, Naive Bayes, HTML5, CSS3, JavaScript
-- **Key Features:**
-  - Real-time phishing detection with 95-97% accuracy
-  - TF-IDF vectorization with Multinomial Naive Bayes
-  - Responsive web interface for email analysis
-  - Input validation and secure text processing
-  - Model performance metrics display
-- **ML Pipeline:** NLTK preprocessing → TF-IDF feature extraction → Naive Bayes classification
-
----
-
-### 💼 **CareerPilot AI - Placement Prep Platform**
-*Full-stack SaaS platform for students - AI Resume Tailoring, DSA Tracking, Interview Prep*
-
-- **Repository:** [carrer-ai-pilot-](https://github.com/vivek-1710/carrer-ai-pilot-)
-- **Live Demo:** [carrer-ai-pilot.vercel.app](https://carrer-ai-pilot.vercel.app)
-- **Technologies:** React, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, Google Gemini API, Docker
-- **Core Features:**
-  - 🎯 AI Resume Tailoring with ATS checking
-  - 📚 DSA Tracker with contribution heatmaps
-  - 🎤 AI Interview Simulator (Technical, HR, Behavioral)
-  - 📊 Career Roadmap & Skill Gap Analysis
-  - 🏢 Internship Tracker (Kanban board)
-  - 🏆 Certificates Vault & Achievement Timeline
-- **Architecture:** Microservices-ready, containerized with Docker Compose
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vivek-1710&show_icons=true&theme=radical&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vivek-1710&layout=compact&theme=radical&hide_border=true)
-
+### **DevOps & Tools**
+<div>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/API%20Design-REST-4285F4?style=flat" alt="REST" />
 </div>
 
 ---
 
-## 🎓 Education
+## 🏆 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 📊 **Business Sales Analytics**
+**End-to-end analytics pipeline with Power BI dashboard**
+
+- **Repo:** [furture-interns-data-analytics](https://github.com/vivek-1710/furture-interns-data-analytics)
+- **Impact:** Analyzed $2.30M revenue across 9,994 orders
+- **Key Findings:** Identified profit drivers (Tech: 17.4%, Furniture: 2.5% margin)
+- **Tech Stack:** Python · Pandas · Power BI · Jupyter
+- **Deliverables:** 18 visualizations · Cleaned dataset · BI Dashboard
+
+</td>
+<td width="50%">
+
+### 🤖 **Phishing Email Detector**
+**ML-powered security analysis system**
+
+- **Repo:** [Phishing-Email-Detector](https://github.com/vivek-1710/Phishing-Email-Detector)
+- **Accuracy:** 95-97% detection rate
+- **Algorithm:** TF-IDF + Naive Bayes
+- **Tech Stack:** Flask · Scikit-Learn · NLTK
+- **Features:** Real-time analysis · Model metrics · Secure processing
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### 💼 **CareerPilot AI - Placement Prep Platform**
+**Full-stack SaaS for student placement preparation** | [Live Demo](https://carrer-ai-pilot.vercel.app)
+
+- **Repo:** [carrer-ai-pilot-](https://github.com/vivek-1710/carrer-ai-pilot-)
+- **Tech Stack:** React · TypeScript · FastAPI · PostgreSQL · Google Gemini API · Docker
+- **Core Features:** AI Resume Tailoring · DSA Tracker · Interview Simulator · Career Roadmap · Internship Kanban · Certificates Vault
+- **Architecture:** Microservices · Containerized · Production-ready
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📈 GitHub Analytics
+
+<div align="center">
+  
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vivek-1710&show_icons=true&theme=elegant&hide_border=false&bg_color=ffffff&title_color=667eea&icon_color=667eea&text_color=333333)
+  
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vivek-1710&layout=compact&theme=elegant&hide_border=false&bg_color=ffffff&title_color=667eea&text_color=333333)
+  
+</div>
+
+---
+
+## 🎓 Education & Background
 
 **B.Tech in Computer Science & Engineering**  
-Sathyabama Institute of Science and Technology
+*Sathyabama Institute of Science and Technology*
+
+**Specialization:** Data Science & AI/ML Engineering  
+**Focus Areas:** Analytics Pipeline Development · Machine Learning · Full-Stack Development
 
 ---
 
-## 💡 Current Focus
+## 💬 Let's Connect & Collaborate
 
-- 📊 Advanced data analytics and business intelligence
-- 🤖 Machine learning model optimization and deployment
-- 🚀 Building scalable full-stack applications
-- 📈 Data visualization and storytelling
+I'm actively seeking opportunities in:
+- 📊 **Data Analytics & BI** roles
+- 🤖 **Machine Learning & AI** projects
+- 🏢 **Internships** in tech
+- 🔗 **Open-source contributions**
 
----
-
-## 🤝 Let's Connect
-
-I'm open to:
-- 💼 **Data Analytics** roles and internships
-- 🎯 **AI/ML** project collaborations
-- 📚 **Mentoring** and knowledge sharing
-- 🔗 **Networking** with fellow developers and data enthusiasts
-
-📧 **Email:** vivekaravapalli@gmail.com  
-🔗 **LinkedIn:** [vivek-aravapalli-462a11316](https://www.linkedin.com/in/vivek-aravapalli-462a11316)  
-💼 **Portfolio:** [CareerPilot AI](https://carrer-ai-pilot.vercel.app)
+<div align="center">
+  
+  [![Email Me](https://img.shields.io/badge/Contact%20Me-vivekaravapalli@gmail.com-blue?style=for-the-badge)](mailto:vivekaravapalli@gmail.com)
+  
+  **[Portfolio](https://carrer-ai-pilot.vercel.app)** • **[LinkedIn](https://www.linkedin.com/in/vivek-aravapalli-462a11316)**
+  
+</div>
 
 ---
 
 <div align="center">
-
-### ⭐ If you find my projects interesting, feel free to star them!
-
-**"Data tells stories, code builds solutions."** 📊💻
-
+  
+  ⭐ **If my projects resonate with you, consider starring them!**
+  
+  *"Data tells stories. Code builds futures."*
+  
 </div>
